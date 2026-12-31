@@ -11,5 +11,5 @@ require (
 
 require (
 	github.com/PaesslerAG/gval v1.0.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
